@@ -1,7 +1,7 @@
-import type { OperationItem } from '../../../../types/helmetPro'
+import type { OperationItem as OperationItemType } from '../../../../types/helmetPro'
 
 interface OperationItemProps {
-  feature: OperationItem
+  feature: OperationItemType
 }
 
 export const OperationItem = ({ feature }: OperationItemProps) => {
