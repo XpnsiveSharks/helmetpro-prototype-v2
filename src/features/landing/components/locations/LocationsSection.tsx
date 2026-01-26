@@ -53,6 +53,8 @@ export const LocationsSection = ({
                       card={card}
                       index={index}
                       currentIndex={currentIndex}
+                      onPrev={onPrev}
+                      onNext={onNext}
                     />
                   )
                 })}

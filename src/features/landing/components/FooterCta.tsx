@@ -27,7 +27,7 @@ export const FooterCta = ({
 
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="flex flex-col items-center text-center mb-24 max-w-2xl mx-auto">
-          <h2 className="font-obviously text-5xl md:text-7xl font-bold tracking-tighter text-textPrimary mb-6">
+          <h2 className="font-obviously text-3xl uppercase md:text-5xl font-bold tracking-tighter text-textPrimary mb-6">
             {heading}
           </h2>
           <p className="font-poppins font-light text-lg text-textSecondary mb-10 max-w-lg">
